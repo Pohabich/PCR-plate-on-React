@@ -1,0 +1,2 @@
+cd C:\Users\tab762\source\repos\react-pcr-plate
+npm start

@@ -1,0 +1,44 @@
+﻿:root {
+    --well-width: 45px;
+    --well-height: 45px;
+    --well-border: 4px;
+}
+
+.well {
+    width: var(--well-width);
+    height: var(--well-height);
+    border-width: var(--well-border);
+    border-style: solid;
+    border-color: skyblue; /* silver*/
+    border-radius: 50%;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.well-mini {
+    width: calc(0.5 * var(--well-width));
+    height: calc(0.5 * var(--well-height));
+    border-width: calc(0.5 * var(--well-border));
+    vertical-align: text-bottom; /*baseline;*/
+    cursor: default;
+}
+
+.well-Sample {
+    background-color: black;
+}
+
+.well-PC {
+    background-color: red;
+}
+
+.well-NC {
+    background-color: green;
+}
+
+.well-Empty {
+    background-color: white;
+}
+
+.well-NA {
+    background-color: gray;
+}
